@@ -62,6 +62,11 @@ Leave `channel` out and Sent picks SMS, WhatsApp or RCS per recipient from your 
 - [**sent-plugin**](https://github.com/sentdm/sent-plugin): Agent Skills plus an MCP server, so Claude Code, Codex and other agents can send, track and debug messages. `npx skills add https://github.com/sentdm/sent-plugin --skill sent`
 - [**n8n-nodes-sent**](https://github.com/sentdm/n8n-nodes-sent): the Sent node for n8n workflows.
 
+### Examples and starter kits
+
+- [**sentdm-examples**](https://github.com/sentdm-examples): official example apps, framework starters, and reference integrations for SMS, WhatsApp, RCS, and Voice.
+- [**sent-dm-voice-samples-apps**](https://github.com/sentdm/sent-dm-voice-samples-apps): runnable Sent Voice sample apps (inbound/outbound AI agents, multi-channel chat + voice, and browser phone).
+
 <br>
 
 <p align="center">
